@@ -1,0 +1,21 @@
+{
+  "input_features": 5,
+  "hidden1": 32,
+  "hidden2": 16,
+  "output": 3,
+  "features": [
+    "close_vs_ma7",
+    "close_vs_ma21",
+    "ma7_vs_ma21",
+    "rsi",
+    "volume_change"
+  ],
+  "labels": {
+    "0": "Sell",
+    "1": "Hold",
+    "2": "Buy"
+  },
+  "ticker_trained_on": "AAPL",
+  "label_horizon_days": 5,
+  "label_threshold": 0.01
+}
